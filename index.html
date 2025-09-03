@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Github Searcher</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">GitHub Searcher</div>
+      <div>
+        <nav>
+          <ul>
+            <li>
+              <a href="https://github.com/peterpontocom" target="_blank"
+                >Portfolio</a
+              >
+            </li>
+            <li>
+              <button type="button" onclick="themeSwitcher()">Theme</button>
+            </li>
+            <li>
+              <a
+                href="https://github.com/peterpontocom"
+                class="github-link"
+                target="_blank"
+                ><img
+                  src="src/image/github-mark.svg"
+                  alt="GitHub Logo"
+                  class="github-logo"
+              /></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="container">
+      <aside>
+        <h1>Who are you looking for?</h1>
+        <form class="search-form">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Enter GitHub username"
+          />
+          <button type="submit">Search</button>
+        </form>
+        <p class="error-message"></p>
+      </aside>
+      <main>
+        <div class="profile">
+          <div class="profile-header">
+            <img
+              src="https://avatar.iran.liara.run/public/41"
+              alt="github avatar"
+              class="avatar"
+            />
+            <div>
+              <h1 class="username">--</h1>
+              <p class="followers">-- followers</p>
+              <p class="following">-- following</p>
+              <p class="repositories">-- repositories</p>
+            </div>
+          </div>
+          <p class="bio">
+            Welcome to GitHub Searcher! To begin exploring GitHub profiles,
+            simply enter a username in the search box. You'll discover detailed
+            information about the user that you are looking for.
+          </p>
+
+          <a class="profile-link" target="_blank">View profile</a>
+        </div>
+      </main>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
